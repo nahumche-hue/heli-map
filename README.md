@@ -1,6 +1,6 @@
 # Israel Helicopter Map (offline PWA)
 
-Chart: IAF helicopter routes map, May 2026 (1:250,000), georeferenced to UTM 36N.
+Chart: IAF  helicopter routes map, May 2026 (1:250,000), georeferenced to UTM 36N.
 
 ## Publish on GitHub Pages
 1. Put all files from this folder in the **root** of a GitHub repo (or a subfolder, e.g. `heli-map/`).
